@@ -3,6 +3,7 @@
   * 目前已无“！”，基本已无“（）”，已无“：”，但应完全使用全角中文逗号和句号。
 * Peer目前翻译为用户。技术术语是“对等端”。还有俗称“节点”。
 * PEX = http://en.wikipedia.org/wiki/Peer_exchange 用户（节点）交换
+* Web Seeds保持原文，便于搜索了解。其实“网络种源”也不错。
 * torrents、trackers等单词如需保留原文，应去掉复数s并将首字母大写，即Torrent、Tracker。
 * .torrent应该保留而非改成Torrent，Torrent含义较多。
 
@@ -12,3 +13,4 @@
 
 # 特例说明：
 * 【\nµTorrent 通常自动管理缓存】的\n是特意加的，因为自动折行有误，µ会成为第一行的最后一个字符。暂未得知各种分辨率下是否有异常情况。
+* 一处these commands似乎应该是following parameters，已在翻译中更改。
