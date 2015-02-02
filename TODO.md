@@ -1,5 +1,5 @@
 # 疑难：
-* Gate 含义未理解，保留原文。官方ID:	DLG_GATE_TORRENT_00
+* Gate 含义未理解，保留原文。官方ID:    DLG_GATE_TORRENT_00
 * SysLink1、Button1、Radio1、Radio2 等几处，未理解，保留原文。
 * 调查问卷中的 Gambling和Dating 未确定用意，保留原文。
 * Scrapes 未理解。
@@ -26,5 +26,9 @@
 # 待反馈（欢迎代为报告官方）：
 * 速度-串流，next hole和encoded rate无法翻译。
 * 一处these commands似乎应该是following parameters，已在翻译中更改。
-* Add RSS Feed... 菜单 原文缺少访问键。其他几例未记录。
+* Add RSS Feed...、Add Device...等菜单 原文缺少访问键。可能是使用频率较低，有意为之。
 * Play File 按钮 无法翻译。
+* 部分省略号是..而不是...，比如传输到..。原因不明，疑似丢失。已在翻译中更改。
+* Plus upgrade对话框标题，应该更新，已经更名为Pro。
+* 勾选更新到测试版、更新前通知我，检查更新，出现的对话框中的内容大多无法翻译。
+* 某段描述中有两个 Queued - 12，重复。
