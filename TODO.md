@@ -2,7 +2,7 @@
 * BUNDLE 的含义。是否是捆绑包。暂定“包”。
 * Gate 含义未理解，保留原文。官方ID:    DLG_GATE_TORRENT_00
 * SysLink1、Button1、Radio1、Radio2 等几处，未理解，保留原文。
-* 调查问卷中的 Gambling和Dating 未确定用意，保留原文。
+* 调查问卷中的 Gambling和Dating【赌博/投机；婚恋状况-交往中；】
 * Scrapes 未理解。
 
 # 存疑：
@@ -11,7 +11,7 @@
   * Queued/排队中，可能翻译不准确。可能是发送缓冲区。
   * Relevance/相关性。可能是共享文件重叠率。
 * arbitrary read 任意读取。是否是指随机读取，或者是任意/任何一次读取。
-* secs ahead of ghost、secs ahead of eye、seconds of underrun 未理解。
+* secs ahead of ghost、secs ahead of eye、seconds of underrun、deadline piece、hole piece、hole piece、next hole 未理解。可能与流传输相关。
 * 几段“This wizard will guide”待测试，有内容存疑的变量。
 * 区块视图中，#和# of Blocks列的定义。
 
@@ -24,9 +24,12 @@
 * chunks和piece的区别，此前是区块和块，现改为单元（chunks仅此一例）和区块（多处译为“区块”）。还有blocks，部分也是区块/数据块的意思。
 + 原文的访问键英文被保留情况下，如&Labs，应该直接保留&L，还是结尾新增(&L)。保留似乎符合惯例，但界面中似乎无法直观看到，比如点开帮助菜单时，按下Alt将导致菜单收回。
 * Inactive 不活动 无活动。
+* announce 通告 宣告；通知。哪个比较好。
+* Tracker，是否有必要和可以改成/翻译成“跟踪器”。不便于搜索和对比，但便于理解概念。
+* ... 是否有必要改成单字符的…中文全角半个省略号。待观察各系统和字体上的效果。记得XP上好像会显示在中间，可能不好看。
 
-# 待反馈（欢迎代为报告官方）：
-* 速度-串流，next hole和encoded rate无法翻译。
+# 待反馈（已反馈，等待回复）：
+* 速度-串流，next hole和encoded rate无法翻译。＃可翻译，在旧版本中。
 * 一处these commands似乎应该是following parameters，已在翻译中更改。
 * Add RSS Feed...、Add Device...等菜单 原文缺少访问键。可能是使用频率较低，有意为之。
 * Play File 按钮 无法翻译。
